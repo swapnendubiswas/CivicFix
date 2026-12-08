@@ -1,0 +1,10 @@
+{
+  "name": "CivicFix — Your City. Your Voice.",
+  "short_name": "CivicFix",
+  "description": "Report, track and improve civic issues in your neighbourhood.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f8f8",
+  "theme_color": "#102c3a",
+  "icons": [{"src":"/civicfix-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
